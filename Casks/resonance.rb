@@ -1,6 +1,6 @@
 cask "resonance" do
-  version "3.6.6"
-  sha256 "681c335b3477ac35b8408e6be1186c8112c70dd1dbe07559a21254c68a56cff5"
+  version "3.6.7"
+  sha256 "084f061318d488c658e9f6e2c2b0f2d41c31f63736d4300b0dfde75397bd81e1"
 
   url "https://github.com/db-mobile/resonance/releases/download/v#{version}/Resonance_#{version}_universal.dmg"
   name "Resonance"
